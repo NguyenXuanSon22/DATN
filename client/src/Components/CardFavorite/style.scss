@@ -1,0 +1,43 @@
+.ant-card {
+  width: 300px !important;
+  position: relative;
+  margin: 10px 0;
+  // min-height: 380px;
+  img {
+    height: 240px;
+  }
+  .ant-card-body {
+    padding: 15px 5px;
+
+    .ant-card-meta-title {
+      font-weight: 500;
+      padding: 5px 0;
+    }
+    .ant-space {
+      display: block;
+      padding: 3px;
+      font-size: 15px;
+    }
+    .icon {
+      position: absolute;
+      top: 45%;
+      right: 5%;
+      font-size: 25px;
+      color: red;
+      &:hover {
+        transform: scale(1.1);
+        opacity: 0.8;
+      }
+    }
+    .price {
+      color: orange;
+    }
+    .type,
+    .acreage {
+      padding: 2px 5px;
+      background-color: #f5f5f5;
+      border: 1px solid #e4e1e1;
+      border-radius: 5px;
+    }
+  }
+}
